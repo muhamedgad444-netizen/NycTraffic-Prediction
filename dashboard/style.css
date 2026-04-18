@@ -219,13 +219,35 @@ code {
   position: relative;
   z-index: 2;
   flex: 1;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  padding: 80px 48px 60px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+.hero-text {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 80px 32px 60px;
-  gap: 28px;
+  align-items: flex-start;
+  text-align: left;
+  gap: 24px;
+}
+.hero-3d {
+  width: 100%;
+  height: 600px;
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md), var(--shadow-glow-blue);
+  background: var(--bg-surface);
+}
+.hero-3d iframe {
+  width: 100%;
+  height: 100%;
+  filter: invert(1) hue-rotate(180deg) brightness(1.2);
 }
 .hero-badge {
   display: inline-flex;
@@ -268,7 +290,7 @@ code {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
 }
 .stat-pill {
   display: flex;
@@ -307,7 +329,7 @@ code {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
 }
 .btn-primary {
   padding: 14px 32px;
@@ -1206,6 +1228,21 @@ code {
   .fi-insights { order: -1; }
 }
 @media (max-width: 900px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 100px 32px 40px;
+  }
+  .hero-text {
+    align-items: center;
+    text-align: center;
+  }
+  .hero-stats, .hero-cta {
+    justify-content: center;
+  }
+  .hero-3d {
+    height: 400px;
+  }
   .predictor-layout  { grid-template-columns: 1fr; }
   .nav-links { display: none; }
   .nav { padding: 20px 24px; }
