@@ -1,5 +1,7 @@
 # 🚦 NYC Traffic Volume Prediction Engine
 
+![Dashboard Preview](dashboard-preview.png)
+
 A comprehensive End-to-End Machine Learning project predicting urban traffic volumes across New York City's five boroughs. This repository contains the data pipelines, model training notebooks, and a premium interactive frontend dashboard.
 
 ## 🚀 Project Overview
